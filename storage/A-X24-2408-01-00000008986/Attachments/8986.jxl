@@ -1,0 +1,2173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JOBFile jobName="8986" version="6.31" product="Trimble Access" productVersion="24.10" productDBVersion="2410-2" controllerSerialNumber="DAD241500435" originalProductVersion="2024.11 (24.10.901)" TimeStamp="2026-02-10T09:28:57"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.trimble.com/schema/JobXML/6_3 http://www.trimble.com/schema/JobXML/6_3/JobXMLSchema-6.31.xsd">
+    <FieldBook>
+
+        <UnitsRecord ID="00000002" TimeStamp="2026-02-10T09:28:57">
+            <DistanceUnits>Metres</DistanceUnits>
+            <HeightUnits>Metres</HeightUnits>
+            <AngleUnits>DMSDegrees</AngleUnits>
+            <AzimuthFormat>Azimuth</AzimuthFormat>
+            <LatitudeLongitudeUnits>DMSDegrees</LatitudeLongitudeUnits>
+            <CoordinateOrder>North-East-Elevation</CoordinateOrder>
+            <TemperatureUnits>Celsius</TemperatureUnits>
+            <PressureUnits>MilliBar</PressureUnits>
+            <GradeUnits>Percentage</GradeUnits>
+            <AreaUnits>SquareMetres</AreaUnits>
+            <VolumeUnits>CubicMetres</VolumeUnits>
+            <StationingFormat>1+000.0</StationingFormat>
+            <StationIndexIncrement/>
+            <PrecisionUnits>DRMS</PrecisionUnits>
+            <DistanceDisplayDPs>3</DistanceDisplayDPs>
+            <CoordinateDisplayDPs>3</CoordinateDisplayDPs>
+            <AreaDisplayDPs>3</AreaDisplayDPs>
+            <VolumeDisplayDPs>3</VolumeDisplayDPs>
+            <AngleDisplayDPs>0</AngleDisplayDPs>
+            <LaserVADisplay>Inclination</LaserVADisplay>
+            <TimeFormat>Local</TimeFormat>
+            <MassUnits>Kilograms</MassUnits>
+            <MassDisplayDPs>3</MassDisplayDPs>
+        </UnitsRecord>
+
+        <FeatureCodingRecord ID="00000003" TimeStamp="2026-02-10T09:28:57">
+            <LibraryName/>
+            <SourceFilename/>
+            <AttributeCheckSum>0</AttributeCheckSum>
+            <AttributesStored>false</AttributesStored>
+        </FeatureCodingRecord>
+
+        <CorrectionsRecord ID="00000004" TimeStamp="2026-02-10T09:28:57">
+            <SouthAzimuth>false</SouthAzimuth>
+            <GridOrientation>IncreasingNorthEast</GridOrientation>
+            <MagneticDeclination>0</MagneticDeclination>
+            <Distances>GroundDistance</Distances>
+            <ApplySeaLevelCorrection>true</ApplySeaLevelCorrection>
+            <NeighbourhoodAdjustment>
+                <Applied>false</Applied>
+                <WeightExponent>0.5</WeightExponent>
+            </NeighbourhoodAdjustment>
+            <ReferenceAzimuth>0</ReferenceAzimuth>
+        </CorrectionsRecord>
+
+        <HorizontalAdjustmentRecord ID="00000006" TimeStamp="2026-02-10T09:28:57">
+            <Type>NoAdjustment</Type>
+        </HorizontalAdjustmentRecord>
+
+        <VerticalAdjustmentRecord ID="00000007" TimeStamp="2026-02-10T09:28:57">
+            <Type>NoAdjustment</Type>
+            <GeoidID/>
+            <VerticalCoordinateReferenceSystemEPSG/>
+            <VerticalDatumEPSG/>
+        </VerticalAdjustmentRecord>
+
+        <JobPropertiesRecord ID="00000008" TimeStamp="2026-02-10T09:28:57">
+            <Reference/>
+            <Description/>
+            <Operator/>
+            <JobNote/>
+            <TectonicPlate>Unknown</TectonicPlate>
+            <ApplyJobPointNameRange>false</ApplyJobPointNameRange>
+            <MinimumJobPointName/>
+            <MaximumJobPointName/>
+        </JobPropertiesRecord>
+
+        <LinkedFilesRecord ID="0000000a" TimeStamp="2026-02-10T09:28:57"/>
+
+        <ActiveMapFilesRecord ID="0000000b" TimeStamp="2026-02-10T09:28:57"/>
+
+        <EllipsoidRecord ID="0000000c" TimeStamp="2026-02-10T09:28:57">
+            <EarthRadius>6378137</EarthRadius>
+            <Flattening>0.00335281068118</Flattening>
+            <LocalEllipsoidEPSG>7019</LocalEllipsoidEPSG>
+            <LocalEllipsoidID>23</LocalEllipsoidID>
+        </EllipsoidRecord>
+
+        <ProjectionRecord ID="0000000d" TimeStamp="2026-02-10T09:28:57">
+            <Projection>
+                <Type>UniversalTransverseMercator</Type>
+                <ShiftGridFileName/>
+                <CentralLatitude>0</CentralLatitude>
+                <CentralLongitude>33</CentralLongitude>
+                <FalseNorthing>0</FalseNorthing>
+                <FalseEasting>500000</FalseEasting>
+                <Scale>0.9996</Scale>
+            </Projection>
+            <LocalSite>
+                <Type>Grid</Type>
+                <ProjectLocationLatitude/>
+                <ProjectLocationLongitude/>
+                <ProjectLocationHeight>0</ProjectLocationHeight>
+            </LocalSite>
+        </ProjectionRecord>
+
+        <DatumRecord ID="0000000e" TimeStamp="2026-02-10T09:28:57">
+            <Type>ThreeParameter</Type>
+            <Direction>WGS84ToLocal</Direction>
+            <EarthRadius>6378137</EarthRadius>
+            <Flattening>0.00335281067183</Flattening>
+            <TranslationX>0</TranslationX>
+            <TranslationY>0</TranslationY>
+            <TranslationZ>0</TranslationZ>
+            <ReferenceGlobalFrameID>23</ReferenceGlobalFrameID>
+            <ReferenceGlobalFrameISO>126</ReferenceGlobalFrameISO>
+            <ReferenceGlobalFrameEPSG>1116</ReferenceGlobalFrameEPSG>
+            <ReferenceGlobalFrameEpoch>2010.00</ReferenceGlobalFrameEpoch>
+            <ReferenceGlobalFrameName>NAD83(2011)</ReferenceGlobalFrameName>
+            <DisplacementModelName>HTDP V3.4.0</DisplacementModelName>
+            <LocalDatumID>234</LocalDatumID>
+            <LocalDatumEPSG>1116</LocalDatumEPSG>
+            <LocalGeographicCoordinateReferenceSystemEPSG>6318</LocalGeographicCoordinateReferenceSystemEPSG>
+            <GlobalGeographicCoordinateReferenceSystemEPSG>6318</GlobalGeographicCoordinateReferenceSystemEPSG>
+            <DatumTransformationEPSG/>
+        </DatumRecord>
+
+        <DisplacementModelsRecord ID="0000000f" TimeStamp="2026-02-10T09:28:57">
+            <DisplacementModel>
+                <Name>ITRF2014</Name>
+                <Realization>ITRF2014</Realization>
+                <SystemID>172</SystemID>
+                <Type>Tectonic</Type>
+                <File>plate_rotations_from_itrf2014.xml</File>
+                <MinEpoch>0</MinEpoch>
+                <MaxEpoch>0</MaxEpoch>
+                <MinimumLatitude>-90</MinimumLatitude>
+                <MaximumLatitude>90</MaximumLatitude>
+                <MinimumLongitude>-180</MinimumLongitude>
+                <MaximumLongitude>180</MaximumLongitude>
+            </DisplacementModel>
+            <DisplacementModel>
+                <Name>HTDP V3.4.0 ALASKA</Name>
+                <Realization>NAD83(2011)</Realization>
+                <SystemID>254</SystemID>
+                <Type>Local</Type>
+                <File>htdp_v3.4.0_alaska_20211019.xml</File>
+                <MinEpoch>2010.00</MinEpoch>
+                <MaxEpoch>0</MaxEpoch>
+                <MinimumLatitude>54</MinimumLatitude>
+                <MaximumLatitude>73</MaximumLatitude>
+                <MinimumLongitude>-170</MinimumLongitude>
+                <MaximumLongitude>-130</MaximumLongitude>
+            </DisplacementModel>
+            <DisplacementModel>
+                <Name>HTDP V3.4.0 CONUS</Name>
+                <Realization>NAD83(2011)</Realization>
+                <SystemID>255</SystemID>
+                <Type>Local</Type>
+                <File>htdp_v3.4.0_conus_20211019.xml</File>
+                <MinEpoch>2010.00</MinEpoch>
+                <MaxEpoch>0</MaxEpoch>
+                <MinimumLatitude>25</MinimumLatitude>
+                <MaximumLatitude>49.75</MaximumLatitude>
+                <MinimumLongitude>-125</MinimumLongitude>
+                <MaximumLongitude>-66</MaximumLongitude>
+            </DisplacementModel>
+            <DisplacementModel>
+                <Name>ITRF2020</Name>
+                <Realization>ITRF2020</Realization>
+                <SystemID>332</SystemID>
+                <Type>Tectonic</Type>
+                <File>plate_rotations_from_itrf2020.xml</File>
+                <MinEpoch>0</MinEpoch>
+                <MaxEpoch>0</MaxEpoch>
+                <MinimumLatitude>-90</MinimumLatitude>
+                <MaximumLatitude>90</MaximumLatitude>
+                <MinimumLongitude>-180</MinimumLongitude>
+                <MaximumLongitude>180</MaximumLongitude>
+            </DisplacementModel>
+        </DisplacementModelsRecord>
+
+        <KinematicTransformationsRecord ID="00000010" TimeStamp="2026-02-10T09:28:57">
+            <KinematicTransformation>
+                <Name>ITRF2014 to NAD83(2011)</Name>
+                <SystemID>232</SystemID>
+                <SourceRealization>ITRF2014</SourceRealization>
+                <TargetRealization>NAD83(2011)</TargetRealization>
+                <ReferenceEpoch>2010.00</ReferenceEpoch>
+                <Type>FourteenParameters</Type>
+                <TranslationX>1.0053</TranslationX>
+                <TranslationY>-1.90921</TranslationY>
+                <TranslationZ>-0.54157</TranslationZ>
+                <RotationX>-26.7815</RotationX>
+                <RotationY>0.42078</RotationY>
+                <RotationZ>-10.93254</RotationZ>
+                <Scale>0.36891</Scale>
+                <DerivativeTranslationX>0.00079</DerivativeTranslationX>
+                <DerivativeTranslationY>-0.0006</DerivativeTranslationY>
+                <DerivativeTranslationZ>-0.00144</DerivativeTranslationZ>
+                <DerivativeRotationX>-0.06669</DerivativeRotationX>
+                <DerivativeRotationY>0.75749</DerivativeRotationY>
+                <DerivativeRotationZ>0.05129</DerivativeRotationZ>
+                <DerivativeScale>-0.07201</DerivativeScale>
+                <VelocityIncluded>false</VelocityIncluded>
+            </KinematicTransformation>
+            <KinematicTransformation>
+                <Name>ITRF2020 to ITRF2014</Name>
+                <SystemID>306</SystemID>
+                <SourceRealization>ITRF2020</SourceRealization>
+                <TargetRealization>ITRF2014</TargetRealization>
+                <ReferenceEpoch>2015.00</ReferenceEpoch>
+                <Type>FourteenParameters</Type>
+                <TranslationX>-0.0014</TranslationX>
+                <TranslationY>-0.0009</TranslationY>
+                <TranslationZ>0.0014</TranslationZ>
+                <RotationX>0</RotationX>
+                <RotationY>0</RotationY>
+                <RotationZ>0</RotationZ>
+                <Scale>-0.42</Scale>
+                <DerivativeTranslationX>0</DerivativeTranslationX>
+                <DerivativeTranslationY>-0.0001</DerivativeTranslationY>
+                <DerivativeTranslationZ>0.0002</DerivativeTranslationZ>
+                <DerivativeRotationX>0</DerivativeRotationX>
+                <DerivativeRotationY>0</DerivativeRotationY>
+                <DerivativeRotationZ>0</DerivativeRotationZ>
+                <DerivativeScale>0</DerivativeScale>
+                <VelocityIncluded>false</VelocityIncluded>
+            </KinematicTransformation>
+        </KinematicTransformationsRecord>
+
+        <ReferenceFrameTransformationsRecord ID="00000011" TimeStamp="2026-02-10T09:28:57">
+            <ReferenceFrameTransformationInformation>
+                <SourceFrameId>19</SourceFrameId>
+                <SourceFrameEPSG>1165</SourceFrameEPSG>
+                <SourceFrameISO>175</SourceFrameISO>
+                <SourceFrameName>ITRF2014</SourceFrameName>
+                <SourceFrameReferenceEpoch>2010.00</SourceFrameReferenceEpoch>
+                <TargetFrameId>23</TargetFrameId>
+                <TargetFrameEPSG>1116</TargetFrameEPSG>
+                <TargetFrameISO>126</TargetFrameISO>
+                <TargetFrameName>NAD83(2011)</TargetFrameName>
+                <TargetFrameReferenceEpoch>2010.00</TargetFrameReferenceEpoch>
+                <DisplacementModels>
+                    <SystemID>172</SystemID>
+                    <SystemID>255</SystemID>
+                    <SystemID>254</SystemID>
+                </DisplacementModels>
+                <KinematicTransformations>
+                    <SystemID>232</SystemID>
+                </KinematicTransformations>
+            </ReferenceFrameTransformationInformation>
+            <ReferenceFrameTransformationInformation>
+                <SourceFrameId>23</SourceFrameId>
+                <SourceFrameEPSG>1116</SourceFrameEPSG>
+                <SourceFrameISO>126</SourceFrameISO>
+                <SourceFrameName>NAD83(2011)</SourceFrameName>
+                <SourceFrameReferenceEpoch>2010.00</SourceFrameReferenceEpoch>
+                <TargetFrameId>19</TargetFrameId>
+                <TargetFrameEPSG>1165</TargetFrameEPSG>
+                <TargetFrameISO>175</TargetFrameISO>
+                <TargetFrameName>ITRF2014</TargetFrameName>
+                <TargetFrameReferenceEpoch>2010.00</TargetFrameReferenceEpoch>
+                <DisplacementModels>
+                    <SystemID>172</SystemID>
+                    <SystemID>255</SystemID>
+                    <SystemID>254</SystemID>
+                </DisplacementModels>
+                <KinematicTransformations>
+                    <SystemID>232</SystemID>
+                </KinematicTransformations>
+            </ReferenceFrameTransformationInformation>
+            <ReferenceFrameTransformationInformation>
+                <SourceFrameId>23</SourceFrameId>
+                <SourceFrameEPSG>1116</SourceFrameEPSG>
+                <SourceFrameISO>126</SourceFrameISO>
+                <SourceFrameName>NAD83(2011)</SourceFrameName>
+                <SourceFrameReferenceEpoch>2010.00</SourceFrameReferenceEpoch>
+                <TargetFrameId>305</TargetFrameId>
+                <TargetFrameEPSG>1322</TargetFrameEPSG>
+                <TargetFrameISO>801</TargetFrameISO>
+                <TargetFrameName>ITRF2020</TargetFrameName>
+                <TargetFrameReferenceEpoch>2015.00</TargetFrameReferenceEpoch>
+                <DisplacementModels>
+                    <SystemID>172</SystemID>
+                    <SystemID>332</SystemID>
+                    <SystemID>255</SystemID>
+                    <SystemID>254</SystemID>
+                </DisplacementModels>
+                <KinematicTransformations>
+                    <SystemID>232</SystemID>
+                    <SystemID>306</SystemID>
+                </KinematicTransformations>
+            </ReferenceFrameTransformationInformation>
+            <ReferenceFrameTransformationInformation>
+                <SourceFrameId>305</SourceFrameId>
+                <SourceFrameEPSG>1322</SourceFrameEPSG>
+                <SourceFrameISO>801</SourceFrameISO>
+                <SourceFrameName>ITRF2020</SourceFrameName>
+                <SourceFrameReferenceEpoch>2015.00</SourceFrameReferenceEpoch>
+                <TargetFrameId>23</TargetFrameId>
+                <TargetFrameEPSG>1116</TargetFrameEPSG>
+                <TargetFrameISO>126</TargetFrameISO>
+                <TargetFrameName>NAD83(2011)</TargetFrameName>
+                <TargetFrameReferenceEpoch>2010.00</TargetFrameReferenceEpoch>
+                <DisplacementModels>
+                    <SystemID>172</SystemID>
+                    <SystemID>332</SystemID>
+                    <SystemID>255</SystemID>
+                    <SystemID>254</SystemID>
+                </DisplacementModels>
+                <KinematicTransformations>
+                    <SystemID>306</SystemID>
+                    <SystemID>232</SystemID>
+                </KinematicTransformations>
+            </ReferenceFrameTransformationInformation>
+        </ReferenceFrameTransformationsRecord>
+
+        <CoordinateSystemRecord ID="00000012" TimeStamp="2026-02-10T09:28:57">
+            <SystemName>World wide/UTM</SystemName>
+            <ZoneName>36 North</ZoneName>
+            <DatumName>NAD83(2011)</DatumName>
+            <ZoneID>895</ZoneID>
+            <ProjectedCoordinateReferenceSystemEPSG/>
+            <CompoundCoordinateReferenceSystemEPSG/>
+        </CoordinateSystemRecord>
+
+        <TimeZoneRecord ID="00000015" TimeStamp="2026-02-10T09:29:00">
+            <ZoneName>Egypt Standard Time</ZoneName>
+            <HoursToUTC>-2</HoursToUTC>
+        </TimeZoneRecord>
+
+        <RoverSurveyOptionsRecord ID="00000017" TimeStamp="2026-02-10T09:30:19">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </RoverSurveyOptionsRecord>
+
+        <BaseSurveyOptionsRecord ID="00000019" TimeStamp="2026-02-10T09:30:19">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </BaseSurveyOptionsRecord>
+
+        <RoverSurveyOptionsRecord ID="00000029" TimeStamp="2026-02-10T09:30:24">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </RoverSurveyOptionsRecord>
+
+        <BaseSurveyOptionsRecord ID="0000002b" TimeStamp="2026-02-10T09:30:24">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </BaseSurveyOptionsRecord>
+
+        <NTRIPDataSourceRecord ID="0000003a" TimeStamp="2026-02-10T09:30:32">
+            <MountPoint>NRS02</MountPoint>
+            <DataFormat/>
+            <Solution/>
+            <IPAddress>41.33.191.236</IPAddress>
+            <IPPort>2101</IPPort>
+        </NTRIPDataSourceRecord>
+
+        <RoverSurveyOptionsRecord ID="0000003b" TimeStamp="2026-02-10T09:30:32">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </RoverSurveyOptionsRecord>
+
+        <SurveyEventRecord ID="0000003c" TimeStamp="2026-02-10T09:30:32">
+            <Event>StartRoverSurvey</Event>
+        </SurveyEventRecord>
+
+        <PointRecord ID="0000003d" TimeStamp="2026-02-10T09:30:38">
+            <Name>RTCM0005</Name>
+            <Code/>
+            <Method>FromBase</Method>
+            <SurveyMethod>KeyedIn</SurveyMethod>
+            <Classification>Normal</Classification>
+            <Deleted>false</Deleted>
+
+            <WGS84>
+                <Latitude>27.767681765994</Latitude>
+                <Longitude>30.724965921881</Longitude>
+                <Height>47.16895717755</Height>
+            </WGS84>
+
+            <ComputedGrid>
+                <North>3073542.1471701</North>
+                <East>275801.43663202</East>
+                <Elevation>47.168979869657</Elevation>
+            </ComputedGrid>
+        </PointRecord>
+
+        <GPSEquipmentRecord ID="00000040" TimeStamp="2026-02-10T09:30:38">
+            <ReceiverType/>
+            <ReceiverSerialNumber/>
+            <ReceiverFirmwareVersion>0</ReceiverFirmwareVersion>
+            <AntennaType>AdV Null Antenna</AntennaType>
+            <AntennaSerialNumber/>
+            <AntennaNumber>255</AntennaNumber>
+            <AntennaMeasurementMethod>Antenna Phase Center</AntennaMeasurementMethod>
+            <AntennaMethod>1</AntennaMethod>
+            <AntennaTapeAdjustment>0</AntennaTapeAdjustment>
+            <AntennaHorizontalOffset>0</AntennaHorizontalOffset>
+            <AntennaVerticalOffset>0</AntennaVerticalOffset>
+        </GPSEquipmentRecord>
+
+        <AntennaRecord ID="00000041" TimeStamp="2026-02-10T09:30:38">
+            <MeasuredHeight>0</MeasuredHeight>
+            <MeasurementType>Corrected</MeasurementType>
+            <GPSEquipmentID>00000040</GPSEquipmentID>
+            <ReducedHeight>0</ReducedHeight>
+        </AntennaRecord>
+
+        <ReferenceRecord ID="00000042" TimeStamp="2026-02-10T09:30:38">
+            <PointName>RTCM0005</PointName>
+            <AntennaID>00000041</AntennaID>
+        </ReferenceRecord>
+
+        <IMUCenteringAlignmentRecord ID="00000043" TimeStamp="2026-02-10T09:30:38">
+            <SerialNumber>6418729411</SerialNumber>
+            <TiltEvent>StartSurvey</TiltEvent>
+            <CalibrationTimeRemaining/>
+            <CalibrationTimeoutPeriod/>
+            <SensorStatus>NotCalibrated</SensorStatus>
+            <CalibrationTime>
+                <GPSWeek>0</GPSWeek>
+                <Seconds>0</Seconds>
+            </CalibrationTime>
+            <YawAdjustment>0</YawAdjustment>
+            <PitchAdjustment>0</PitchAdjustment>
+            <RollAdjustment>0</RollAdjustment>
+            <PitchDistance>0</PitchDistance>
+            <RollDistance>0</RollDistance>
+        </IMUCenteringAlignmentRecord>
+
+        <InitialisationRecord ID="00000044" TimeStamp="2026-02-10T09:30:38">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>199834</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <InitialisationRecord ID="00000045" TimeStamp="2026-02-10T09:31:05">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>199861</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <InitialisationRecord ID="00000046" TimeStamp="2026-02-10T09:31:15">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>199871</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <GPSEquipmentRecord ID="00000047" TimeStamp="2026-02-10T09:31:19">
+            <ReceiverType>R12i</ReceiverType>
+            <ReceiverSerialNumber>6418729411</ReceiverSerialNumber>
+            <ReceiverFirmwareVersion>6.4</ReceiverFirmwareVersion>
+            <AntennaType>R12i Internal</AntennaType>
+            <AntennaSerialNumber/>
+            <AntennaNumber>610</AntennaNumber>
+            <AntennaMeasurementMethod>Bottom of quick release</AntennaMeasurementMethod>
+            <AntennaMethod>1</AntennaMethod>
+            <AntennaTapeAdjustment>0</AntennaTapeAdjustment>
+            <AntennaHorizontalOffset>0</AntennaHorizontalOffset>
+            <AntennaVerticalOffset>0.17932</AntennaVerticalOffset>
+            <AntennaMeasurementKey>Method1</AntennaMeasurementKey>
+        </GPSEquipmentRecord>
+
+        <AntennaRecord ID="00000048" TimeStamp="2026-02-10T09:31:19">
+            <MeasuredHeight>5.5</MeasuredHeight>
+            <MeasurementType>Raw</MeasurementType>
+            <GPSEquipmentID>00000047</GPSEquipmentID>
+            <ReducedHeight>5.67932</ReducedHeight>
+        </AntennaRecord>
+
+        <PointRecord ID="00000049" TimeStamp="2026-02-10T09:31:19">
+            <Name>1</Name>
+            <Code>e</Code>
+            <Method>GpsRTKQuickMark</Method>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+            <Deleted>true</Deleted>
+
+            <ECEFDeltas>
+                <DeltaX>-8445.7724547228</DeltaX>
+                <DeltaY>16271.572146342</DeltaY>
+                <DeltaZ>-2058.6181166428</DeltaZ>
+            </ECEFDeltas>
+            <ReferenceRecordID>00000042</ReferenceRecordID>
+            <RTK_Base>RTCM0005</RTK_Base>
+            <AntennaID>00000048</AntennaID>
+
+            <ComputedGrid>
+                <North>3070891.3083328</North>
+                <East>294061.17201747</East>
+                <Elevation>40.980055103696</Elevation>
+            </ComputedGrid>
+            <DeviceAxisOrientation>
+                <Type>VerticalTiltError</Type>
+                <Attitude>
+                    <Pitch>-2.8142492423641</Pitch>
+                    <Roll>4.0044652743622</Roll>
+                    <Yaw/>
+                </Attitude>
+            </DeviceAxisOrientation>
+            <Precision>
+                <Horizontal>0.01492567331633</Horizontal>
+                <Vertical>0.04262076690793</Vertical>
+            </Precision>
+            <QualityControl1>
+                <MinimumNumberOfSatellites>26</MinimumNumberOfSatellites>
+                <MinGPSSVs>8</MinGPSSVs>
+                <MinGLONASSSVs>7</MinGLONASSSVs>
+                <MinGalileoSVs>5</MinGalileoSVs>
+                <MinQZSSSVs>0</MinQZSSSVs>
+                <MinBeiDouSVs>6</MinBeiDouSVs>
+                <NumberOfSatellites>32</NumberOfSatellites>
+                <NumGPSSVs>8</NumGPSSVs>
+                <NumGLONASSSVs>7</NumGLONASSSVs>
+                <NumGalileoSVs>5</NumGalileoSVs>
+                <NumQZSSSVs>0</NumQZSSSVs>
+                <NumBeiDouSVs>12</NumBeiDouSVs>
+                <NumNavICSVs>0</NumNavICSVs>
+                <RelativeDOPs>false</RelativeDOPs>
+                <PDOP>1.296666264534</PDOP>
+                <GDOP>2.0577125795125</GDOP>
+                <HDOP>0.56364488601685</HDOP>
+                <VDOP>1.1677533388138</VDOP>
+                <PDOP_AtStore>1.1170288324356</PDOP_AtStore>
+                <GDOP_AtStore>1.7897649267613</GDOP_AtStore>
+                <HDOP_AtStore>0.48174542188644</HDOP_AtStore>
+                <VDOP_AtStore>1.0078068971634</VDOP_AtStore>
+                <NumberOfPositionsUsed>1</NumberOfPositionsUsed>
+                <HorizontalStandardDeviation/>
+                <VerticalStandardDeviation/>
+                <StartTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>199871</Seconds>
+                </StartTime>
+                <EndTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>199875</Seconds>
+                </EndTime>
+                <MonitorStatus>NotMonitored</MonitorStatus>
+                <RTCMAge>1</RTCMAge>
+                <Warnings>
+                    <ExcessTiltWarning>Yes</ExcessTiltWarning>
+                    <ExcessTiltAtStorage>Yes</ExcessTiltAtStorage>
+                    <ExcessMovementWarning>NotChecked</ExcessMovementWarning>
+                    <ExcessMovementAtStorage>NotChecked</ExcessMovementAtStorage>
+                    <PoorPrecisionsWarning>No</PoorPrecisionsWarning>
+                    <PoorPrecisionsAtStorage>No</PoorPrecisionsAtStorage>
+                    <MagneticDisturbanceWarning>NotSupported</MagneticDisturbanceWarning>
+                    <MagneticDisturbanceAtStorage>NotSupported</MagneticDisturbanceAtStorage>
+                    <BadEnvironmentWarning>NotChecked</BadEnvironmentWarning>
+                    <BadEnvironmentAtStorage>NotChecked</BadEnvironmentAtStorage>
+                    <AINSAlignmentWarning>NotChecked</AINSAlignmentWarning>
+                    <AINSAlignmentAtStorage>NotChecked</AINSAlignmentAtStorage>
+                </Warnings>
+                <SVList>
+                    <SV Number="12" System="GPS"/>
+                    <SV Number="13" System="GPS"/>
+                    <SV Number="14" System="GPS"/>
+                    <SV Number="15" System="GPS"/>
+                    <SV Number="17" System="GPS"/>
+                    <SV Number="19" System="GPS"/>
+                    <SV Number="22" System="GPS"/>
+                    <SV Number="24" System="GPS"/>
+                    <SV Number="1" System="GLONASS"/>
+                    <SV Number="7" System="GLONASS"/>
+                    <SV Number="8" System="GLONASS"/>
+                    <SV Number="9" System="GLONASS"/>
+                    <SV Number="10" System="GLONASS"/>
+                    <SV Number="19" System="GLONASS"/>
+                    <SV Number="21" System="GLONASS"/>
+                    <SV Number="7" System="GALILEO"/>
+                    <SV Number="27" System="GALILEO"/>
+                    <SV Number="29" System="GALILEO"/>
+                    <SV Number="30" System="GALILEO"/>
+                    <SV Number="34" System="GALILEO"/>
+                    <SV Number="5" System="BEIDOU"/>
+                    <SV Number="7" System="BEIDOU"/>
+                    <SV Number="10" System="BEIDOU"/>
+                    <SV Number="21" System="BEIDOU"/>
+                    <SV Number="24" System="BEIDOU"/>
+                    <SV Number="26" System="BEIDOU"/>
+                    <SV Number="29" System="BEIDOU"/>
+                    <SV Number="35" System="BEIDOU"/>
+                    <SV Number="40" System="BEIDOU"/>
+                    <SV Number="42" System="BEIDOU"/>
+                    <SV Number="44" System="BEIDOU"/>
+                    <SV Number="45" System="BEIDOU"/>
+                </SVList>
+            </QualityControl1>
+            <Notes>
+                <Note>Deleted 9:53:12 AM 2/10/2026</Note>
+            </Notes>
+        </PointRecord>
+
+        <NoteRecord ID="00000052" TimeStamp="2026-02-10T09:31:35">
+            <Notes>
+                <Note>New Reference Station message: Forced disconnect after user input timeout</Note>
+            </Notes>
+        </NoteRecord>
+
+        <PointRecord ID="00000053" TimeStamp="2026-02-10T09:31:38">
+            <Name>2</Name>
+            <Code>e</Code>
+            <Method>GpsRTKQuickMark</Method>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+            <Deleted>false</Deleted>
+
+            <ECEFDeltas>
+                <DeltaX>-8449.4324129568</DeltaX>
+                <DeltaY>16272.420116675</DeltaY>
+                <DeltaZ>-2053.1950723217</DeltaZ>
+            </ECEFDeltas>
+            <ReferenceRecordID>00000042</ReferenceRecordID>
+            <RTK_Base>RTCM0005</RTK_Base>
+            <AntennaID>00000048</AntennaID>
+
+            <ComputedGrid>
+                <North>3070897.3224759</North>
+                <East>294063.8825021</East>
+                <Elevation>41.111280140235</Elevation>
+            </ComputedGrid>
+            <DeviceAxisOrientation>
+                <Type>VerticalTiltError</Type>
+                <Attitude>
+                    <Pitch>0.26867023754678</Pitch>
+                    <Roll>3.3874921729385</Roll>
+                    <Yaw/>
+                </Attitude>
+            </DeviceAxisOrientation>
+            <Precision>
+                <Horizontal>0.01387798443231</Horizontal>
+                <Vertical>0.03997104242444</Vertical>
+            </Precision>
+            <QualityControl1>
+                <MinimumNumberOfSatellites>33</MinimumNumberOfSatellites>
+                <MinGPSSVs>9</MinGPSSVs>
+                <MinGLONASSSVs>7</MinGLONASSSVs>
+                <MinGalileoSVs>5</MinGalileoSVs>
+                <MinQZSSSVs>0</MinQZSSSVs>
+                <MinBeiDouSVs>12</MinBeiDouSVs>
+                <NumberOfSatellites>35</NumberOfSatellites>
+                <NumGPSSVs>9</NumGPSSVs>
+                <NumGLONASSSVs>7</NumGLONASSSVs>
+                <NumGalileoSVs>7</NumGalileoSVs>
+                <NumQZSSSVs>0</NumQZSSSVs>
+                <NumBeiDouSVs>12</NumBeiDouSVs>
+                <NumNavICSVs>0</NumNavICSVs>
+                <RelativeDOPs>false</RelativeDOPs>
+                <PDOP>1.093603849411</PDOP>
+                <GDOP>1.7461649741373</GDOP>
+                <HDOP>0.46953678131104</HDOP>
+                <VDOP>0.98767638206482</VDOP>
+                <PDOP_AtStore>1.0239239931107</PDOP_AtStore>
+                <GDOP_AtStore>1.603038103167</GDOP_AtStore>
+                <HDOP_AtStore>0.45067730545998</HDOP_AtStore>
+                <VDOP_AtStore>0.91940754652023</VDOP_AtStore>
+                <NumberOfPositionsUsed>1</NumberOfPositionsUsed>
+                <HorizontalStandardDeviation/>
+                <VerticalStandardDeviation/>
+                <StartTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>199887</Seconds>
+                </StartTime>
+                <EndTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>199895</Seconds>
+                </EndTime>
+                <MonitorStatus>NotMonitored</MonitorStatus>
+                <RTCMAge>4</RTCMAge>
+                <Warnings>
+                    <ExcessTiltWarning>Yes</ExcessTiltWarning>
+                    <ExcessTiltAtStorage>Yes</ExcessTiltAtStorage>
+                    <ExcessMovementWarning>NotChecked</ExcessMovementWarning>
+                    <ExcessMovementAtStorage>NotChecked</ExcessMovementAtStorage>
+                    <PoorPrecisionsWarning>No</PoorPrecisionsWarning>
+                    <PoorPrecisionsAtStorage>No</PoorPrecisionsAtStorage>
+                    <MagneticDisturbanceWarning>NotSupported</MagneticDisturbanceWarning>
+                    <MagneticDisturbanceAtStorage>NotSupported</MagneticDisturbanceAtStorage>
+                    <BadEnvironmentWarning>NotChecked</BadEnvironmentWarning>
+                    <BadEnvironmentAtStorage>NotChecked</BadEnvironmentAtStorage>
+                    <AINSAlignmentWarning>NotChecked</AINSAlignmentWarning>
+                    <AINSAlignmentAtStorage>NotChecked</AINSAlignmentAtStorage>
+                </Warnings>
+                <SVList>
+                    <SV Number="6" System="GPS"/>
+                    <SV Number="12" System="GPS"/>
+                    <SV Number="13" System="GPS"/>
+                    <SV Number="14" System="GPS"/>
+                    <SV Number="15" System="GPS"/>
+                    <SV Number="17" System="GPS"/>
+                    <SV Number="19" System="GPS"/>
+                    <SV Number="22" System="GPS"/>
+                    <SV Number="24" System="GPS"/>
+                    <SV Number="1" System="GLONASS"/>
+                    <SV Number="7" System="GLONASS"/>
+                    <SV Number="8" System="GLONASS"/>
+                    <SV Number="9" System="GLONASS"/>
+                    <SV Number="10" System="GLONASS"/>
+                    <SV Number="19" System="GLONASS"/>
+                    <SV Number="21" System="GLONASS"/>
+                    <SV Number="7" System="GALILEO"/>
+                    <SV Number="8" System="GALILEO"/>
+                    <SV Number="15" System="GALILEO"/>
+                    <SV Number="27" System="GALILEO"/>
+                    <SV Number="29" System="GALILEO"/>
+                    <SV Number="30" System="GALILEO"/>
+                    <SV Number="34" System="GALILEO"/>
+                    <SV Number="5" System="BEIDOU"/>
+                    <SV Number="7" System="BEIDOU"/>
+                    <SV Number="10" System="BEIDOU"/>
+                    <SV Number="21" System="BEIDOU"/>
+                    <SV Number="24" System="BEIDOU"/>
+                    <SV Number="26" System="BEIDOU"/>
+                    <SV Number="29" System="BEIDOU"/>
+                    <SV Number="35" System="BEIDOU"/>
+                    <SV Number="40" System="BEIDOU"/>
+                    <SV Number="42" System="BEIDOU"/>
+                    <SV Number="44" System="BEIDOU"/>
+                    <SV Number="45" System="BEIDOU"/>
+                </SVList>
+            </QualityControl1>
+        </PointRecord>
+
+        <InitialisationRecord ID="0000005c" TimeStamp="2026-02-10T09:31:55">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>199911</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <NTRIPDataSourceRecord ID="0000005d" TimeStamp="2026-02-10T09:32:03">
+            <MountPoint>NRS02</MountPoint>
+            <DataFormat/>
+            <Solution/>
+            <IPAddress>41.33.191.236</IPAddress>
+            <IPPort>2101</IPPort>
+        </NTRIPDataSourceRecord>
+
+        <InitialisationRecord ID="0000005e" TimeStamp="2026-02-10T09:32:05">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>199920</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <PointRecord ID="0000005f" TimeStamp="2026-02-10T09:32:10">
+            <Name>3</Name>
+            <Code>e</Code>
+            <Method>GpsRTKQuickMark</Method>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+            <Deleted>false</Deleted>
+
+            <ECEFDeltas>
+                <DeltaX>-8446.1447910089</DeltaX>
+                <DeltaY>16263.191561079</DeltaY>
+                <DeltaZ>-2049.5204024892</DeltaZ>
+            </ECEFDeltas>
+            <ReferenceRecordID>00000042</ReferenceRecordID>
+            <RTK_Base>RTCM0005</RTK_Base>
+            <AntennaID>00000048</AntennaID>
+
+            <ComputedGrid>
+                <North>3070901.6315585</North>
+                <East>294054.34651712</East>
+                <Elevation>41.122826659876</Elevation>
+            </ComputedGrid>
+            <DeviceAxisOrientation>
+                <Type>VerticalTiltError</Type>
+                <Attitude>
+                    <Pitch>-2.7609704831312</Pitch>
+                    <Roll>2.0229423750158</Roll>
+                    <Yaw/>
+                </Attitude>
+            </DeviceAxisOrientation>
+            <Precision>
+                <Horizontal>0.0129171353521</Horizontal>
+                <Vertical>0.03474196046591</Vertical>
+            </Precision>
+            <QualityControl1>
+                <MinimumNumberOfSatellites>36</MinimumNumberOfSatellites>
+                <MinGPSSVs>9</MinGPSSVs>
+                <MinGLONASSSVs>7</MinGLONASSSVs>
+                <MinGalileoSVs>7</MinGalileoSVs>
+                <MinQZSSSVs>0</MinQZSSSVs>
+                <MinBeiDouSVs>13</MinBeiDouSVs>
+                <NumberOfSatellites>36</NumberOfSatellites>
+                <NumGPSSVs>9</NumGPSSVs>
+                <NumGLONASSSVs>7</NumGLONASSSVs>
+                <NumGalileoSVs>7</NumGalileoSVs>
+                <NumQZSSSVs>0</NumQZSSSVs>
+                <NumBeiDouSVs>13</NumBeiDouSVs>
+                <NumNavICSVs>0</NumNavICSVs>
+                <RelativeDOPs>false</RelativeDOPs>
+                <PDOP>1.021861076355</PDOP>
+                <GDOP>1.5998721399989</GDOP>
+                <HDOP>0.44483831524849</HDOP>
+                <VDOP>0.91995596885681</VDOP>
+                <PDOP_AtStore>1.021861076355</PDOP_AtStore>
+                <GDOP_AtStore>1.5998721399989</GDOP_AtStore>
+                <HDOP_AtStore>0.44483831524849</HDOP_AtStore>
+                <VDOP_AtStore>0.91995596885681</VDOP_AtStore>
+                <NumberOfPositionsUsed>1</NumberOfPositionsUsed>
+                <HorizontalStandardDeviation/>
+                <VerticalStandardDeviation/>
+                <StartTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>199923</Seconds>
+                </StartTime>
+                <EndTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>199926</Seconds>
+                </EndTime>
+                <MonitorStatus>NotMonitored</MonitorStatus>
+                <RTCMAge>1</RTCMAge>
+                <Warnings>
+                    <ExcessTiltWarning>Yes</ExcessTiltWarning>
+                    <ExcessTiltAtStorage>Yes</ExcessTiltAtStorage>
+                    <ExcessMovementWarning>NotChecked</ExcessMovementWarning>
+                    <ExcessMovementAtStorage>NotChecked</ExcessMovementAtStorage>
+                    <PoorPrecisionsWarning>No</PoorPrecisionsWarning>
+                    <PoorPrecisionsAtStorage>No</PoorPrecisionsAtStorage>
+                    <MagneticDisturbanceWarning>NotSupported</MagneticDisturbanceWarning>
+                    <MagneticDisturbanceAtStorage>NotSupported</MagneticDisturbanceAtStorage>
+                    <BadEnvironmentWarning>NotChecked</BadEnvironmentWarning>
+                    <BadEnvironmentAtStorage>NotChecked</BadEnvironmentAtStorage>
+                    <AINSAlignmentWarning>NotChecked</AINSAlignmentWarning>
+                    <AINSAlignmentAtStorage>NotChecked</AINSAlignmentAtStorage>
+                </Warnings>
+                <SVList>
+                    <SV Number="6" System="GPS"/>
+                    <SV Number="12" System="GPS"/>
+                    <SV Number="13" System="GPS"/>
+                    <SV Number="14" System="GPS"/>
+                    <SV Number="15" System="GPS"/>
+                    <SV Number="17" System="GPS"/>
+                    <SV Number="19" System="GPS"/>
+                    <SV Number="22" System="GPS"/>
+                    <SV Number="24" System="GPS"/>
+                    <SV Number="1" System="GLONASS"/>
+                    <SV Number="7" System="GLONASS"/>
+                    <SV Number="8" System="GLONASS"/>
+                    <SV Number="9" System="GLONASS"/>
+                    <SV Number="10" System="GLONASS"/>
+                    <SV Number="19" System="GLONASS"/>
+                    <SV Number="21" System="GLONASS"/>
+                    <SV Number="7" System="GALILEO"/>
+                    <SV Number="8" System="GALILEO"/>
+                    <SV Number="15" System="GALILEO"/>
+                    <SV Number="27" System="GALILEO"/>
+                    <SV Number="29" System="GALILEO"/>
+                    <SV Number="30" System="GALILEO"/>
+                    <SV Number="34" System="GALILEO"/>
+                    <SV Number="2" System="BEIDOU"/>
+                    <SV Number="5" System="BEIDOU"/>
+                    <SV Number="7" System="BEIDOU"/>
+                    <SV Number="10" System="BEIDOU"/>
+                    <SV Number="21" System="BEIDOU"/>
+                    <SV Number="24" System="BEIDOU"/>
+                    <SV Number="26" System="BEIDOU"/>
+                    <SV Number="29" System="BEIDOU"/>
+                    <SV Number="35" System="BEIDOU"/>
+                    <SV Number="40" System="BEIDOU"/>
+                    <SV Number="42" System="BEIDOU"/>
+                    <SV Number="44" System="BEIDOU"/>
+                    <SV Number="45" System="BEIDOU"/>
+                </SVList>
+            </QualityControl1>
+        </PointRecord>
+
+        <PointRecord ID="00000068" TimeStamp="2026-02-10T09:32:32">
+            <Name>4</Name>
+            <Code>e</Code>
+            <Method>GpsRTKQuickMark</Method>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+            <Deleted>false</Deleted>
+
+            <ECEFDeltas>
+                <DeltaX>-8442.382692351</DeltaX>
+                <DeltaY>16262.382998811</DeltaY>
+                <DeltaZ>-2054.9080610722</DeltaZ>
+            </ECEFDeltas>
+            <ReferenceRecordID>00000042</ReferenceRecordID>
+            <RTK_Base>RTCM0005</RTK_Base>
+            <AntennaID>00000048</AntennaID>
+
+            <ComputedGrid>
+                <North>3070895.5988257</North>
+                <East>294051.61705299</East>
+                <Elevation>41.103548914867</Elevation>
+            </ComputedGrid>
+            <DeviceAxisOrientation>
+                <Type>VerticalTiltError</Type>
+                <Attitude>
+                    <Pitch>-0.03022579628456</Pitch>
+                    <Roll>3.558979020357</Roll>
+                    <Yaw/>
+                </Attitude>
+            </DeviceAxisOrientation>
+            <Precision>
+                <Horizontal>0.01283080630664</Horizontal>
+                <Vertical>0.03280167654157</Vertical>
+            </Precision>
+            <QualityControl1>
+                <MinimumNumberOfSatellites>36</MinimumNumberOfSatellites>
+                <MinGPSSVs>9</MinGPSSVs>
+                <MinGLONASSSVs>7</MinGLONASSSVs>
+                <MinGalileoSVs>7</MinGalileoSVs>
+                <MinQZSSSVs>0</MinQZSSSVs>
+                <MinBeiDouSVs>13</MinBeiDouSVs>
+                <NumberOfSatellites>36</NumberOfSatellites>
+                <NumGPSSVs>9</NumGPSSVs>
+                <NumGLONASSSVs>7</NumGLONASSSVs>
+                <NumGalileoSVs>7</NumGalileoSVs>
+                <NumQZSSSVs>0</NumQZSSSVs>
+                <NumBeiDouSVs>13</NumBeiDouSVs>
+                <NumNavICSVs>0</NumNavICSVs>
+                <RelativeDOPs>false</RelativeDOPs>
+                <PDOP>1.0223790407181</PDOP>
+                <GDOP>1.600409460023</GDOP>
+                <HDOP>0.44494542479515</HDOP>
+                <VDOP>0.92047953605652</VDOP>
+                <PDOP_AtStore>1.0223790407181</PDOP_AtStore>
+                <GDOP_AtStore>1.600409460023</GDOP_AtStore>
+                <HDOP_AtStore>0.44494542479515</HDOP_AtStore>
+                <VDOP_AtStore>0.92047953605652</VDOP_AtStore>
+                <NumberOfPositionsUsed>1</NumberOfPositionsUsed>
+                <HorizontalStandardDeviation/>
+                <VerticalStandardDeviation/>
+                <StartTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>199946</Seconds>
+                </StartTime>
+                <EndTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>199948</Seconds>
+                </EndTime>
+                <MonitorStatus>NotMonitored</MonitorStatus>
+                <RTCMAge>1</RTCMAge>
+                <Warnings>
+                    <ExcessTiltWarning>Yes</ExcessTiltWarning>
+                    <ExcessTiltAtStorage>Yes</ExcessTiltAtStorage>
+                    <ExcessMovementWarning>NotChecked</ExcessMovementWarning>
+                    <ExcessMovementAtStorage>NotChecked</ExcessMovementAtStorage>
+                    <PoorPrecisionsWarning>No</PoorPrecisionsWarning>
+                    <PoorPrecisionsAtStorage>No</PoorPrecisionsAtStorage>
+                    <MagneticDisturbanceWarning>NotSupported</MagneticDisturbanceWarning>
+                    <MagneticDisturbanceAtStorage>NotSupported</MagneticDisturbanceAtStorage>
+                    <BadEnvironmentWarning>NotChecked</BadEnvironmentWarning>
+                    <BadEnvironmentAtStorage>NotChecked</BadEnvironmentAtStorage>
+                    <AINSAlignmentWarning>NotChecked</AINSAlignmentWarning>
+                    <AINSAlignmentAtStorage>NotChecked</AINSAlignmentAtStorage>
+                </Warnings>
+                <SVList>
+                    <SV Number="6" System="GPS"/>
+                    <SV Number="12" System="GPS"/>
+                    <SV Number="13" System="GPS"/>
+                    <SV Number="14" System="GPS"/>
+                    <SV Number="15" System="GPS"/>
+                    <SV Number="17" System="GPS"/>
+                    <SV Number="19" System="GPS"/>
+                    <SV Number="22" System="GPS"/>
+                    <SV Number="24" System="GPS"/>
+                    <SV Number="1" System="GLONASS"/>
+                    <SV Number="7" System="GLONASS"/>
+                    <SV Number="8" System="GLONASS"/>
+                    <SV Number="9" System="GLONASS"/>
+                    <SV Number="10" System="GLONASS"/>
+                    <SV Number="19" System="GLONASS"/>
+                    <SV Number="21" System="GLONASS"/>
+                    <SV Number="7" System="GALILEO"/>
+                    <SV Number="8" System="GALILEO"/>
+                    <SV Number="15" System="GALILEO"/>
+                    <SV Number="27" System="GALILEO"/>
+                    <SV Number="29" System="GALILEO"/>
+                    <SV Number="30" System="GALILEO"/>
+                    <SV Number="34" System="GALILEO"/>
+                    <SV Number="2" System="BEIDOU"/>
+                    <SV Number="5" System="BEIDOU"/>
+                    <SV Number="7" System="BEIDOU"/>
+                    <SV Number="10" System="BEIDOU"/>
+                    <SV Number="21" System="BEIDOU"/>
+                    <SV Number="24" System="BEIDOU"/>
+                    <SV Number="26" System="BEIDOU"/>
+                    <SV Number="29" System="BEIDOU"/>
+                    <SV Number="35" System="BEIDOU"/>
+                    <SV Number="40" System="BEIDOU"/>
+                    <SV Number="42" System="BEIDOU"/>
+                    <SV Number="44" System="BEIDOU"/>
+                    <SV Number="45" System="BEIDOU"/>
+                </SVList>
+            </QualityControl1>
+        </PointRecord>
+
+        <InitialisationRecord ID="00000071" TimeStamp="2026-02-10T09:33:25">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>200001</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <NTRIPDataSourceRecord ID="00000072" TimeStamp="2026-02-10T09:50:13">
+            <MountPoint>NRS02</MountPoint>
+            <DataFormat/>
+            <Solution/>
+            <IPAddress>41.33.191.236</IPAddress>
+            <IPPort>2101</IPPort>
+        </NTRIPDataSourceRecord>
+
+        <NoteRecord ID="00000073" TimeStamp="2026-02-10T09:50:16">
+            <Notes>
+                <Note>New base station detected</Note>
+            </Notes>
+        </NoteRecord>
+
+        <SurveyEventRecord ID="00000074" TimeStamp="2026-02-10T09:50:18">
+            <Event>EndSurvey</Event>
+        </SurveyEventRecord>
+
+        <RoverSurveyOptionsRecord ID="00000076" TimeStamp="2026-02-10T09:50:22">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </RoverSurveyOptionsRecord>
+
+        <BaseSurveyOptionsRecord ID="00000078" TimeStamp="2026-02-10T09:50:22">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </BaseSurveyOptionsRecord>
+
+        <NTRIPDataSourceRecord ID="00000087" TimeStamp="2026-02-10T09:50:35">
+            <MountPoint>NRS02</MountPoint>
+            <DataFormat/>
+            <Solution/>
+            <IPAddress>41.33.191.236</IPAddress>
+            <IPPort>2101</IPPort>
+        </NTRIPDataSourceRecord>
+
+        <RoverSurveyOptionsRecord ID="00000088" TimeStamp="2026-02-10T09:50:35">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </RoverSurveyOptionsRecord>
+
+        <SurveyEventRecord ID="00000089" TimeStamp="2026-02-10T09:50:35">
+            <Event>StartRoverSurvey</Event>
+        </SurveyEventRecord>
+
+        <PointRecord ID="0000008a" TimeStamp="2026-02-10T09:50:40">
+            <Name>RTCM0003</Name>
+            <Code/>
+            <Method>FromBase</Method>
+            <SurveyMethod>KeyedIn</SurveyMethod>
+            <Classification>Normal</Classification>
+            <Deleted>false</Deleted>
+
+            <WGS84>
+                <Latitude>27.735593197156</Latitude>
+                <Longitude>30.844126089801</Longitude>
+                <Height>65.372466791421</Height>
+            </WGS84>
+
+            <ComputedGrid>
+                <North>3069774.5168337</North>
+                <East>287485.26849047</East>
+                <Elevation>65.372489435238</Elevation>
+            </ComputedGrid>
+        </PointRecord>
+
+        <GPSEquipmentRecord ID="0000008d" TimeStamp="2026-02-10T09:50:40">
+            <ReceiverType/>
+            <ReceiverSerialNumber/>
+            <ReceiverFirmwareVersion>0</ReceiverFirmwareVersion>
+            <AntennaType>AdV Null Antenna</AntennaType>
+            <AntennaSerialNumber/>
+            <AntennaNumber>255</AntennaNumber>
+            <AntennaMeasurementMethod>Antenna Phase Center</AntennaMeasurementMethod>
+            <AntennaMethod>1</AntennaMethod>
+            <AntennaTapeAdjustment>0</AntennaTapeAdjustment>
+            <AntennaHorizontalOffset>0</AntennaHorizontalOffset>
+            <AntennaVerticalOffset>0</AntennaVerticalOffset>
+        </GPSEquipmentRecord>
+
+        <AntennaRecord ID="0000008e" TimeStamp="2026-02-10T09:50:40">
+            <MeasuredHeight>0.08540000021458</MeasuredHeight>
+            <MeasurementType>Corrected</MeasurementType>
+            <GPSEquipmentID>0000008d</GPSEquipmentID>
+            <ReducedHeight>0.08540000021458</ReducedHeight>
+        </AntennaRecord>
+
+        <ReferenceRecord ID="0000008f" TimeStamp="2026-02-10T09:50:40">
+            <PointName>RTCM0003</PointName>
+            <AntennaID>0000008e</AntennaID>
+        </ReferenceRecord>
+
+        <IMUCenteringAlignmentRecord ID="00000090" TimeStamp="2026-02-10T09:50:41">
+            <SerialNumber>6418729411</SerialNumber>
+            <TiltEvent>StartSurvey</TiltEvent>
+            <CalibrationTimeRemaining/>
+            <CalibrationTimeoutPeriod/>
+            <SensorStatus>NotCalibrated</SensorStatus>
+            <CalibrationTime>
+                <GPSWeek>0</GPSWeek>
+                <Seconds>0</Seconds>
+            </CalibrationTime>
+            <YawAdjustment>0</YawAdjustment>
+            <PitchAdjustment>0</PitchAdjustment>
+            <RollAdjustment>0</RollAdjustment>
+            <PitchDistance>0</PitchDistance>
+            <RollDistance>0</RollDistance>
+        </IMUCenteringAlignmentRecord>
+
+        <InitialisationRecord ID="00000091" TimeStamp="2026-02-10T09:50:42">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>201039</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <InitialisationRecord ID="00000092" TimeStamp="2026-02-10T09:51:24">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>201080</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <InitialisationRecord ID="00000093" TimeStamp="2026-02-10T09:51:28">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>201084</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <InitialisationRecord ID="00000094" TimeStamp="2026-02-10T09:51:32">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>201087</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <NoteRecord ID="00000095" TimeStamp="2026-02-10T09:51:36">
+            <Notes>
+                <Note>New Reference Station message: Forced disconnect after user input timeout</Note>
+            </Notes>
+        </NoteRecord>
+
+        <NTRIPDataSourceRecord ID="00000096" TimeStamp="2026-02-10T09:52:05">
+            <MountPoint>NRS02</MountPoint>
+            <DataFormat/>
+            <Solution/>
+            <IPAddress>41.33.191.236</IPAddress>
+            <IPPort>2101</IPPort>
+        </NTRIPDataSourceRecord>
+
+        <InitialisationRecord ID="00000097" TimeStamp="2026-02-10T09:52:08">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>201124</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <GPSEquipmentRecord ID="00000098" TimeStamp="2026-02-10T09:52:27">
+            <ReceiverType>R12i</ReceiverType>
+            <ReceiverSerialNumber>6418729411</ReceiverSerialNumber>
+            <ReceiverFirmwareVersion>6.4</ReceiverFirmwareVersion>
+            <AntennaType>R12i Internal</AntennaType>
+            <AntennaSerialNumber/>
+            <AntennaNumber>610</AntennaNumber>
+            <AntennaMeasurementMethod>Bottom of quick release</AntennaMeasurementMethod>
+            <AntennaMethod>1</AntennaMethod>
+            <AntennaTapeAdjustment>0</AntennaTapeAdjustment>
+            <AntennaHorizontalOffset>0</AntennaHorizontalOffset>
+            <AntennaVerticalOffset>0.17932</AntennaVerticalOffset>
+            <AntennaMeasurementKey>Method1</AntennaMeasurementKey>
+        </GPSEquipmentRecord>
+
+        <AntennaRecord ID="0000009a" TimeStamp="2026-02-10T09:53:01">
+            <MeasuredHeight>7</MeasuredHeight>
+            <MeasurementType>Raw</MeasurementType>
+            <GPSEquipmentID>00000098</GPSEquipmentID>
+            <ReducedHeight>7.17932</ReducedHeight>
+        </AntennaRecord>
+
+        <PointRecord ID="0000009d" TimeStamp="2026-02-10T09:53:12">
+            <Name>1</Name>
+            <Code>e</Code>
+            <Method>GpsRTKQuickMark</Method>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+            <Deleted>true</Deleted>
+
+            <ECEFDeltas>
+                <DeltaX>-3902.7001352096</DeltaX>
+                <DeltaY>5306.2075518528</DeltaY>
+                <DeltaZ>1178.6066951901</DeltaZ>
+            </ECEFDeltas>
+            <ReferenceRecordID>0000008f</ReferenceRecordID>
+            <RTK_Base>RTCM0003</RTK_Base>
+            <AntennaID>0000009a</AntennaID>
+
+            <ComputedGrid>
+                <North>3070996.0819376</North>
+                <East>294065.19748063</East>
+                <Elevation>52.501067105859</Elevation>
+            </ComputedGrid>
+            <DeviceAxisOrientation>
+                <Type>VerticalTiltError</Type>
+                <Attitude>
+                    <Pitch>0.34048365240405</Pitch>
+                    <Roll>1.6335273093639</Roll>
+                    <Yaw/>
+                </Attitude>
+            </DeviceAxisOrientation>
+            <Precision>
+                <Horizontal>0.00874025270142</Horizontal>
+                <Vertical>0.02003945969045</Vertical>
+            </Precision>
+            <QualityControl1>
+                <MinimumNumberOfSatellites>36</MinimumNumberOfSatellites>
+                <MinGPSSVs>9</MinGPSSVs>
+                <MinGLONASSSVs>5</MinGLONASSSVs>
+                <MinGalileoSVs>8</MinGalileoSVs>
+                <MinQZSSSVs>0</MinQZSSSVs>
+                <MinBeiDouSVs>14</MinBeiDouSVs>
+                <NumberOfSatellites>36</NumberOfSatellites>
+                <NumGPSSVs>9</NumGPSSVs>
+                <NumGLONASSSVs>5</NumGLONASSSVs>
+                <NumGalileoSVs>8</NumGalileoSVs>
+                <NumQZSSSVs>0</NumQZSSSVs>
+                <NumBeiDouSVs>14</NumBeiDouSVs>
+                <NumNavICSVs>0</NumNavICSVs>
+                <RelativeDOPs>false</RelativeDOPs>
+                <PDOP>0.9462805390358</PDOP>
+                <GDOP>1.4847020205969</GDOP>
+                <HDOP>0.41441002488136</HDOP>
+                <VDOP>0.85071212053299</VDOP>
+                <PDOP_AtStore>0.9462805390358</PDOP_AtStore>
+                <GDOP_AtStore>1.4847020205969</GDOP_AtStore>
+                <HDOP_AtStore>0.41441002488136</HDOP_AtStore>
+                <VDOP_AtStore>0.85071212053299</VDOP_AtStore>
+                <NumberOfPositionsUsed>1</NumberOfPositionsUsed>
+                <HorizontalStandardDeviation/>
+                <VerticalStandardDeviation/>
+                <StartTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>201176</Seconds>
+                </StartTime>
+                <EndTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>201177</Seconds>
+                </EndTime>
+                <MonitorStatus>NotMonitored</MonitorStatus>
+                <RTCMAge>1</RTCMAge>
+                <Warnings>
+                    <ExcessTiltWarning>Yes</ExcessTiltWarning>
+                    <ExcessTiltAtStorage>Yes</ExcessTiltAtStorage>
+                    <ExcessMovementWarning>NotChecked</ExcessMovementWarning>
+                    <ExcessMovementAtStorage>NotChecked</ExcessMovementAtStorage>
+                    <PoorPrecisionsWarning>No</PoorPrecisionsWarning>
+                    <PoorPrecisionsAtStorage>No</PoorPrecisionsAtStorage>
+                    <MagneticDisturbanceWarning>NotSupported</MagneticDisturbanceWarning>
+                    <MagneticDisturbanceAtStorage>NotSupported</MagneticDisturbanceAtStorage>
+                    <BadEnvironmentWarning>NotChecked</BadEnvironmentWarning>
+                    <BadEnvironmentAtStorage>NotChecked</BadEnvironmentAtStorage>
+                    <AINSAlignmentWarning>NotChecked</AINSAlignmentWarning>
+                    <AINSAlignmentAtStorage>NotChecked</AINSAlignmentAtStorage>
+                </Warnings>
+                <SVList>
+                    <SV Number="6" System="GPS"/>
+                    <SV Number="11" System="GPS"/>
+                    <SV Number="12" System="GPS"/>
+                    <SV Number="13" System="GPS"/>
+                    <SV Number="15" System="GPS"/>
+                    <SV Number="17" System="GPS"/>
+                    <SV Number="19" System="GPS"/>
+                    <SV Number="22" System="GPS"/>
+                    <SV Number="24" System="GPS"/>
+                    <SV Number="1" System="GLONASS"/>
+                    <SV Number="8" System="GLONASS"/>
+                    <SV Number="9" System="GLONASS"/>
+                    <SV Number="10" System="GLONASS"/>
+                    <SV Number="21" System="GLONASS"/>
+                    <SV Number="7" System="GALILEO"/>
+                    <SV Number="8" System="GALILEO"/>
+                    <SV Number="15" System="GALILEO"/>
+                    <SV Number="21" System="GALILEO"/>
+                    <SV Number="27" System="GALILEO"/>
+                    <SV Number="29" System="GALILEO"/>
+                    <SV Number="30" System="GALILEO"/>
+                    <SV Number="34" System="GALILEO"/>
+                    <SV Number="2" System="BEIDOU"/>
+                    <SV Number="5" System="BEIDOU"/>
+                    <SV Number="14" System="BEIDOU"/>
+                    <SV Number="21" System="BEIDOU"/>
+                    <SV Number="24" System="BEIDOU"/>
+                    <SV Number="26" System="BEIDOU"/>
+                    <SV Number="29" System="BEIDOU"/>
+                    <SV Number="33" System="BEIDOU"/>
+                    <SV Number="35" System="BEIDOU"/>
+                    <SV Number="40" System="BEIDOU"/>
+                    <SV Number="42" System="BEIDOU"/>
+                    <SV Number="44" System="BEIDOU"/>
+                    <SV Number="45" System="BEIDOU"/>
+                    <SV Number="60" System="BEIDOU"/>
+                </SVList>
+            </QualityControl1>
+            <Notes>
+                <Note>Deleted 10:39:56 AM 2/10/2026</Note>
+            </Notes>
+        </PointRecord>
+
+        <InitialisationRecord ID="000000a6" TimeStamp="2026-02-10T09:53:27">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>201203</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <NTRIPDataSourceRecord ID="000000a7" TimeStamp="2026-02-10T09:54:01">
+            <MountPoint>NRS02</MountPoint>
+            <DataFormat/>
+            <Solution/>
+            <IPAddress>41.33.191.236</IPAddress>
+            <IPPort>2101</IPPort>
+        </NTRIPDataSourceRecord>
+
+        <InitialisationRecord ID="000000a8" TimeStamp="2026-02-10T09:54:03">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>201239</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <InitialisationRecord ID="000000a9" TimeStamp="2026-02-10T09:55:23">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>201319</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <SurveyEventRecord ID="000000aa" TimeStamp="2026-02-10T09:59:34">
+            <Event>EndSurvey</Event>
+        </SurveyEventRecord>
+
+        <RoverSurveyOptionsRecord ID="000000ae" TimeStamp="2026-02-10T10:40:00">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </RoverSurveyOptionsRecord>
+
+        <BaseSurveyOptionsRecord ID="000000b0" TimeStamp="2026-02-10T10:40:00">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </BaseSurveyOptionsRecord>
+
+        <NTRIPDataSourceRecord ID="000000bf" TimeStamp="2026-02-10T10:40:13">
+            <MountPoint>NRS02</MountPoint>
+            <DataFormat/>
+            <Solution/>
+            <IPAddress>41.33.191.236</IPAddress>
+            <IPPort>2101</IPPort>
+        </NTRIPDataSourceRecord>
+
+        <RoverSurveyOptionsRecord ID="000000c0" TimeStamp="2026-02-10T10:40:13">
+            <ElevationMask>10</ElevationMask>
+            <PDOPMask>6</PDOPMask>
+        </RoverSurveyOptionsRecord>
+
+        <SurveyEventRecord ID="000000c1" TimeStamp="2026-02-10T10:40:13">
+            <Event>StartRoverSurvey</Event>
+        </SurveyEventRecord>
+
+        <GPSEquipmentRecord ID="000000c2" TimeStamp="2026-02-10T10:40:18">
+            <ReceiverType/>
+            <ReceiverSerialNumber/>
+            <ReceiverFirmwareVersion>0</ReceiverFirmwareVersion>
+            <AntennaType>AdV Null Antenna</AntennaType>
+            <AntennaSerialNumber/>
+            <AntennaNumber>255</AntennaNumber>
+            <AntennaMeasurementMethod>Antenna Phase Center</AntennaMeasurementMethod>
+            <AntennaMethod>1</AntennaMethod>
+            <AntennaTapeAdjustment>0</AntennaTapeAdjustment>
+            <AntennaHorizontalOffset>0</AntennaHorizontalOffset>
+            <AntennaVerticalOffset>0</AntennaVerticalOffset>
+        </GPSEquipmentRecord>
+
+        <AntennaRecord ID="000000c3" TimeStamp="2026-02-10T10:40:18">
+            <MeasuredHeight>0.08540000021458</MeasuredHeight>
+            <MeasurementType>Corrected</MeasurementType>
+            <GPSEquipmentID>000000c2</GPSEquipmentID>
+            <ReducedHeight>0.08540000021458</ReducedHeight>
+        </AntennaRecord>
+
+        <ReferenceRecord ID="000000c4" TimeStamp="2026-02-10T10:40:18">
+            <PointName>RTCM0003</PointName>
+            <AntennaID>000000c3</AntennaID>
+        </ReferenceRecord>
+
+        <IMUCenteringAlignmentRecord ID="000000c5" TimeStamp="2026-02-10T10:40:18">
+            <SerialNumber>6418729411</SerialNumber>
+            <TiltEvent>StartSurvey</TiltEvent>
+            <CalibrationTimeRemaining/>
+            <CalibrationTimeoutPeriod/>
+            <SensorStatus>NotCalibrated</SensorStatus>
+            <CalibrationTime>
+                <GPSWeek>0</GPSWeek>
+                <Seconds>0</Seconds>
+            </CalibrationTime>
+            <YawAdjustment>0</YawAdjustment>
+            <PitchAdjustment>0</PitchAdjustment>
+            <RollAdjustment>0</RollAdjustment>
+            <PitchDistance>0</PitchDistance>
+            <RollDistance>0</RollDistance>
+        </IMUCenteringAlignmentRecord>
+
+        <InitialisationRecord ID="000000c6" TimeStamp="2026-02-10T10:40:18">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>204014</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <InitialisationRecord ID="000000c7" TimeStamp="2026-02-10T10:40:28">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>204024</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <InitialisationRecord ID="000000c8" TimeStamp="2026-02-10T10:40:46">
+            <InitialisationEvent>RTKInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>204042</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <GPSEquipmentRecord ID="000000c9" TimeStamp="2026-02-10T10:40:50">
+            <ReceiverType>R12i</ReceiverType>
+            <ReceiverSerialNumber>6418729411</ReceiverSerialNumber>
+            <ReceiverFirmwareVersion>6.4</ReceiverFirmwareVersion>
+            <AntennaType>R12i Internal</AntennaType>
+            <AntennaSerialNumber/>
+            <AntennaNumber>610</AntennaNumber>
+            <AntennaMeasurementMethod>Bottom of quick release</AntennaMeasurementMethod>
+            <AntennaMethod>1</AntennaMethod>
+            <AntennaTapeAdjustment>0</AntennaTapeAdjustment>
+            <AntennaHorizontalOffset>0</AntennaHorizontalOffset>
+            <AntennaVerticalOffset>0.17932</AntennaVerticalOffset>
+            <AntennaMeasurementKey>Method1</AntennaMeasurementKey>
+        </GPSEquipmentRecord>
+
+        <AntennaRecord ID="000000ca" TimeStamp="2026-02-10T10:40:50">
+            <MeasuredHeight>7</MeasuredHeight>
+            <MeasurementType>Raw</MeasurementType>
+            <GPSEquipmentID>000000c9</GPSEquipmentID>
+            <ReducedHeight>7.17932</ReducedHeight>
+        </AntennaRecord>
+
+        <PointRecord ID="000000cb" TimeStamp="2026-02-10T10:40:50">
+            <Name>1</Name>
+            <Code>e</Code>
+            <Method>GpsRTKQuickMark</Method>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+            <Deleted>false</Deleted>
+
+            <ECEFDeltas>
+                <DeltaX>-3859.544677713</DeltaX>
+                <DeltaY>5330.0470641227</DeltaY>
+                <DeltaZ>1086.725331685</DeltaZ>
+            </ECEFDeltas>
+            <ReferenceRecordID>000000c4</ReferenceRecordID>
+            <RTK_Base>RTCM0003</RTK_Base>
+            <AntennaID>000000ca</AntennaID>
+
+            <ComputedGrid>
+                <North>3070891.858429</North>
+                <East>294061.71136905</East>
+                <Elevation>53.330424492872</Elevation>
+            </ComputedGrid>
+            <DeviceAxisOrientation>
+                <Type>VerticalTiltError</Type>
+                <Attitude>
+                    <Pitch>1.1341824789737</Pitch>
+                    <Roll>0.62288619486139</Roll>
+                    <Yaw/>
+                </Attitude>
+            </DeviceAxisOrientation>
+            <Precision>
+                <Horizontal>0.01164301157068</Horizontal>
+                <Vertical>0.02158341370523</Vertical>
+            </Precision>
+            <QualityControl1>
+                <MinimumNumberOfSatellites>35</MinimumNumberOfSatellites>
+                <MinGPSSVs>8</MinGPSSVs>
+                <MinGLONASSSVs>6</MinGLONASSSVs>
+                <MinGalileoSVs>9</MinGalileoSVs>
+                <MinQZSSSVs>0</MinQZSSSVs>
+                <MinBeiDouSVs>12</MinBeiDouSVs>
+                <NumberOfSatellites>35</NumberOfSatellites>
+                <NumGPSSVs>8</NumGPSSVs>
+                <NumGLONASSSVs>6</NumGLONASSSVs>
+                <NumGalileoSVs>9</NumGalileoSVs>
+                <NumQZSSSVs>0</NumQZSSSVs>
+                <NumBeiDouSVs>12</NumBeiDouSVs>
+                <NumNavICSVs>0</NumNavICSVs>
+                <RelativeDOPs>false</RelativeDOPs>
+                <PDOP>0.93270170688629</PDOP>
+                <GDOP>1.4425474782257</GDOP>
+                <HDOP>0.42952361702919</HDOP>
+                <VDOP>0.82791548967361</VDOP>
+                <PDOP_AtStore>0.9326936006546</PDOP_AtStore>
+                <GDOP_AtStore>1.4425379628461</GDOP_AtStore>
+                <HDOP_AtStore>0.42952361702919</HDOP_AtStore>
+                <VDOP_AtStore>0.82790505886078</VDOP_AtStore>
+                <NumberOfPositionsUsed>1</NumberOfPositionsUsed>
+                <HorizontalStandardDeviation/>
+                <VerticalStandardDeviation/>
+                <StartTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>204044</Seconds>
+                </StartTime>
+                <EndTime>
+                    <GPSWeek>2405</GPSWeek>
+                    <Seconds>204046</Seconds>
+                </EndTime>
+                <MonitorStatus>NotMonitored</MonitorStatus>
+                <RTCMAge>1</RTCMAge>
+                <Warnings>
+                    <ExcessTiltWarning>Yes</ExcessTiltWarning>
+                    <ExcessTiltAtStorage>Yes</ExcessTiltAtStorage>
+                    <ExcessMovementWarning>NotChecked</ExcessMovementWarning>
+                    <ExcessMovementAtStorage>NotChecked</ExcessMovementAtStorage>
+                    <PoorPrecisionsWarning>No</PoorPrecisionsWarning>
+                    <PoorPrecisionsAtStorage>No</PoorPrecisionsAtStorage>
+                    <MagneticDisturbanceWarning>NotSupported</MagneticDisturbanceWarning>
+                    <MagneticDisturbanceAtStorage>NotSupported</MagneticDisturbanceAtStorage>
+                    <BadEnvironmentWarning>NotChecked</BadEnvironmentWarning>
+                    <BadEnvironmentAtStorage>NotChecked</BadEnvironmentAtStorage>
+                    <AINSAlignmentWarning>NotChecked</AINSAlignmentWarning>
+                    <AINSAlignmentAtStorage>NotChecked</AINSAlignmentAtStorage>
+                </Warnings>
+                <SVList>
+                    <SV Number="6" System="GPS"/>
+                    <SV Number="11" System="GPS"/>
+                    <SV Number="12" System="GPS"/>
+                    <SV Number="13" System="GPS"/>
+                    <SV Number="15" System="GPS"/>
+                    <SV Number="19" System="GPS"/>
+                    <SV Number="24" System="GPS"/>
+                    <SV Number="25" System="GPS"/>
+                    <SV Number="1" System="GLONASS"/>
+                    <SV Number="2" System="GLONASS"/>
+                    <SV Number="8" System="GLONASS"/>
+                    <SV Number="10" System="GLONASS"/>
+                    <SV Number="21" System="GLONASS"/>
+                    <SV Number="22" System="GLONASS"/>
+                    <SV Number="7" System="GALILEO"/>
+                    <SV Number="13" System="GALILEO"/>
+                    <SV Number="15" System="GALILEO"/>
+                    <SV Number="19" System="GALILEO"/>
+                    <SV Number="21" System="GALILEO"/>
+                    <SV Number="27" System="GALILEO"/>
+                    <SV Number="29" System="GALILEO"/>
+                    <SV Number="30" System="GALILEO"/>
+                    <SV Number="34" System="GALILEO"/>
+                    <SV Number="2" System="BEIDOU"/>
+                    <SV Number="5" System="BEIDOU"/>
+                    <SV Number="12" System="BEIDOU"/>
+                    <SV Number="14" System="BEIDOU"/>
+                    <SV Number="24" System="BEIDOU"/>
+                    <SV Number="26" System="BEIDOU"/>
+                    <SV Number="33" System="BEIDOU"/>
+                    <SV Number="35" System="BEIDOU"/>
+                    <SV Number="42" System="BEIDOU"/>
+                    <SV Number="44" System="BEIDOU"/>
+                    <SV Number="45" System="BEIDOU"/>
+                    <SV Number="60" System="BEIDOU"/>
+                </SVList>
+            </QualityControl1>
+        </PointRecord>
+
+        <NoteRecord ID="000000d4" TimeStamp="2026-02-10T10:41:14">
+            <Notes>
+                <Note>New Reference Station message: Forced disconnect after user input timeout</Note>
+            </Notes>
+        </NoteRecord>
+
+        <InitialisationRecord ID="000000d5" TimeStamp="2026-02-10T10:41:30">
+            <InitialisationEvent>RTKNotInitialised</InitialisationEvent>
+            <Time>
+                <GPSWeek>2405</GPSWeek>
+                <Seconds>204086</Seconds>
+            </Time>
+            <InitialisationType>OnTheFly</InitialisationType>
+            <SurveyType>RealTime</SurveyType>
+            <InitialisationCounter/>
+            <PointName/>
+        </InitialisationRecord>
+
+        <NoteRecord ID="000000d6" TimeStamp="2026-02-10T18:49:30">
+            <Notes>
+                <Note>Exported file: C:\ProgramData\Trimble\Trimble Data\Projects\taknin malawe2026-2-10\8986.jxl</Note>
+            </Notes>
+        </NoteRecord>
+
+        <ExportedFilesListRecord ID="000000d7" TimeStamp="2026-02-10T18:49:30">
+            <File>8986.jxl</File>
+        </ExportedFilesListRecord>
+
+        <NoteRecord ID="000000d8" TimeStamp="2026-02-10T18:50:04">
+            <Notes>
+                <Note>Exported file: C:\ProgramData\Trimble\Trimble Data\Projects\taknin malawe2026-2-10\8986.jxl</Note>
+            </Notes>
+        </NoteRecord>
+
+        <NoteRecord ID="000000d9" TimeStamp="2026-02-10T19:26:08">
+            <Notes>
+                <Note>Exported file: C:\ProgramData\Trimble\Trimble Data\Projects\taknin malawe2026-2-10\8986.jxl</Note>
+            </Notes>
+        </NoteRecord>
+
+        <NoteRecord ID="000000da" TimeStamp="2026-02-10T19:29:34">
+            <Notes>
+                <Note>Exported file: C:\ProgramData\Trimble\Trimble Data\Projects\taknin malawe2026-2-10\8986.jxl</Note>
+            </Notes>
+        </NoteRecord>
+
+        <NoteRecord ID="000000db" TimeStamp="2026-02-10T19:31:22">
+            <Notes>
+                <Note>Exported file: C:\ProgramData\Trimble\Trimble Data\Projects\taknin malawe2026-2-10\8986.jxl</Note>
+            </Notes>
+        </NoteRecord>
+    </FieldBook>
+
+    <Reductions>
+
+        <Point>
+            <ID>0000003d</ID>
+            <Name>RTCM0005</Name>
+            <Code/>
+            <SurveyMethod>KeyedIn</SurveyMethod>
+            <Classification>Normal</Classification>
+
+            <WGS84>
+                <Latitude>27.767681765994</Latitude>
+                <Longitude>30.724965921881</Longitude>
+                <Height>47.16895717755</Height>
+            </WGS84>
+
+            <Grid>
+                <North>3073542.1471701</North>
+                <East>275801.43663202</East>
+                <Elevation>47.168979869657</Elevation>
+            </Grid>
+        </Point>
+
+        <Point>
+            <ID>00000053</ID>
+            <Name>2</Name>
+            <Code>e</Code>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+
+            <WGS84>
+                <Latitude>27.746746397892</Latitude>
+                <Longitude>30.910633388518</Longitude>
+                <Height>41.111257479638</Height>
+            </WGS84>
+
+            <Grid>
+                <North>3070897.3224759</North>
+                <East>294063.8825021</East>
+                <Elevation>41.111280140235</Elevation>
+            </Grid>
+        </Point>
+
+        <Point>
+            <ID>0000005f</ID>
+            <Name>3</Name>
+            <Code>e</Code>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+
+            <WGS84>
+                <Latitude>27.746783811465</Latitude>
+                <Longitude>30.910535949417</Longitude>
+                <Height>41.122803999223</Height>
+            </WGS84>
+
+            <Grid>
+                <North>3070901.6315585</North>
+                <East>294054.34651712</East>
+                <Elevation>41.122826659876</Elevation>
+            </Grid>
+        </Point>
+
+        <Point>
+            <ID>00000068</ID>
+            <Name>4</Name>
+            <Code>e</Code>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+
+            <WGS84>
+                <Latitude>27.746728968287</Latitude>
+                <Longitude>30.910509311156</Longitude>
+                <Height>41.103526254297</Height>
+            </WGS84>
+
+            <Grid>
+                <North>3070895.5988257</North>
+                <East>294051.61705299</East>
+                <Elevation>41.103548914867</Elevation>
+            </Grid>
+        </Point>
+
+        <Point>
+            <ID>0000008a</ID>
+            <Name>RTCM0003</Name>
+            <Code/>
+            <SurveyMethod>KeyedIn</SurveyMethod>
+            <Classification>Normal</Classification>
+
+            <WGS84>
+                <Latitude>27.735593197156</Latitude>
+                <Longitude>30.844126089801</Longitude>
+                <Height>65.372466791421</Height>
+            </WGS84>
+
+            <Grid>
+                <North>3069774.5168337</North>
+                <East>287485.26849047</East>
+                <Elevation>65.372489435238</Elevation>
+            </Grid>
+        </Point>
+
+        <Point>
+            <ID>000000cb</ID>
+            <Name>1</Name>
+            <Code>e</Code>
+            <SurveyMethod>RTK</SurveyMethod>
+            <Classification>Normal</Classification>
+
+            <WGS84>
+                <Latitude>27.746696770743</Latitude>
+                <Longitude>30.910612313861</Longitude>
+                <Height>53.33040183235</Height>
+            </WGS84>
+
+            <Grid>
+                <North>3070891.858429</North>
+                <East>294061.71136905</East>
+                <Elevation>53.330424492872</Elevation>
+            </Grid>
+        </Point>
+    </Reductions>
+
+    <Environment>
+
+        <DisplaySettings>
+            <DistanceUnits>Metres</DistanceUnits>
+            <HeightUnits>Metres</HeightUnits>
+            <AngleUnits>DMSDegrees</AngleUnits>
+            <AzimuthFormat>Azimuth</AzimuthFormat>
+            <LatitudeLongitudeUnits>DMSDegrees</LatitudeLongitudeUnits>
+            <CoordinateOrder>North-East-Elevation</CoordinateOrder>
+            <TemperatureUnits>Celsius</TemperatureUnits>
+            <PressureUnits>MilliBar</PressureUnits>
+            <GradeUnits>Percentage</GradeUnits>
+            <AreaUnits>SquareMetres</AreaUnits>
+            <VolumeUnits>CubicMetres</VolumeUnits>
+            <StationingFormat>1+000.0</StationingFormat>
+            <StationIndexIncrement/>
+            <PrecisionUnits>DRMS</PrecisionUnits>
+            <DistanceDisplayDPs>3</DistanceDisplayDPs>
+            <CoordinateDisplayDPs>3</CoordinateDisplayDPs>
+            <AreaDisplayDPs>3</AreaDisplayDPs>
+            <VolumeDisplayDPs>3</VolumeDisplayDPs>
+            <AngleDisplayDPs>0</AngleDisplayDPs>
+            <LaserVADisplay>Inclination</LaserVADisplay>
+            <TimeFormat>Local</TimeFormat>
+            <MassUnits>Kilograms</MassUnits>
+            <MassDisplayDPs>3</MassDisplayDPs>
+        </DisplaySettings>
+
+        <CoordinateSystem>
+            <SystemName>World wide/UTM</SystemName>
+            <ZoneName>36 North</ZoneName>
+            <DatumName>NAD83(2011)</DatumName>
+            <ZoneID>895</ZoneID>
+            <ProjectedCoordinateReferenceSystemEPSG/>
+            <CompoundCoordinateReferenceSystemEPSG/>
+            <Ellipsoid>
+                <EarthRadius>6378137</EarthRadius>
+                <Flattening>0.00335281068118</Flattening>
+                <LocalEllipsoidEPSG>7019</LocalEllipsoidEPSG>
+                <LocalEllipsoidID>23</LocalEllipsoidID>
+            </Ellipsoid>
+            <Projection>
+                <Type>UniversalTransverseMercator</Type>
+                <ShiftGridFileName/>
+                <CentralLatitude>0</CentralLatitude>
+                <CentralLongitude>33</CentralLongitude>
+                <FalseNorthing>0</FalseNorthing>
+                <FalseEasting>500000</FalseEasting>
+                <Scale>0.9996</Scale>
+                <SouthAzimuth>false</SouthAzimuth>
+                <GridOrientation>IncreasingNorthEast</GridOrientation>
+                <ApplySeaLevelCorrection>true</ApplySeaLevelCorrection>
+                <MagneticDeclination>0</MagneticDeclination>
+                <Distances>GroundDistance</Distances>
+                <ReferenceAzimuth>0</ReferenceAzimuth>
+            </Projection>
+            <LocalSite>
+                <Type>Grid</Type>
+                <ProjectLocationLatitude/>
+                <ProjectLocationLongitude/>
+                <ProjectLocationHeight>0</ProjectLocationHeight>
+            </LocalSite>
+            <Datum>
+                <Type>ThreeParameter</Type>
+                <Direction>WGS84ToLocal</Direction>
+                <EarthRadius>6378137</EarthRadius>
+                <Flattening>0.00335281067183</Flattening>
+                <TranslationX>0</TranslationX>
+                <TranslationY>0</TranslationY>
+                <TranslationZ>0</TranslationZ>
+                <ReferenceGlobalFrameID>23</ReferenceGlobalFrameID>
+                <ReferenceGlobalFrameISO>126</ReferenceGlobalFrameISO>
+                <ReferenceGlobalFrameEPSG>1116</ReferenceGlobalFrameEPSG>
+                <ReferenceGlobalFrameEpoch>2010.00</ReferenceGlobalFrameEpoch>
+                <ReferenceGlobalFrameName>NAD83(2011)</ReferenceGlobalFrameName>
+                <DisplacementModelName>HTDP V3.4.0</DisplacementModelName>
+                <LocalDatumID>234</LocalDatumID>
+                <LocalDatumEPSG>1116</LocalDatumEPSG>
+                <LocalGeographicCoordinateReferenceSystemEPSG>6318</LocalGeographicCoordinateReferenceSystemEPSG>
+                <GlobalGeographicCoordinateReferenceSystemEPSG>6318</GlobalGeographicCoordinateReferenceSystemEPSG>
+                <DatumTransformationEPSG/>
+            </Datum>
+            <DisplacementModels>
+                <DisplacementModel>
+                    <Name>ITRF2014</Name>
+                    <Realization>ITRF2014</Realization>
+                    <SystemID>172</SystemID>
+                    <Type>Tectonic</Type>
+                    <File>plate_rotations_from_itrf2014.xml</File>
+                    <MinEpoch>0</MinEpoch>
+                    <MaxEpoch>0</MaxEpoch>
+                    <MinimumLatitude>-90</MinimumLatitude>
+                    <MaximumLatitude>90</MaximumLatitude>
+                    <MinimumLongitude>-180</MinimumLongitude>
+                    <MaximumLongitude>180</MaximumLongitude>
+                </DisplacementModel>
+                <DisplacementModel>
+                    <Name>HTDP V3.4.0 ALASKA</Name>
+                    <Realization>NAD83(2011)</Realization>
+                    <SystemID>254</SystemID>
+                    <Type>Local</Type>
+                    <File>htdp_v3.4.0_alaska_20211019.xml</File>
+                    <MinEpoch>2010.00</MinEpoch>
+                    <MaxEpoch>0</MaxEpoch>
+                    <MinimumLatitude>54</MinimumLatitude>
+                    <MaximumLatitude>73</MaximumLatitude>
+                    <MinimumLongitude>-170</MinimumLongitude>
+                    <MaximumLongitude>-130</MaximumLongitude>
+                </DisplacementModel>
+                <DisplacementModel>
+                    <Name>HTDP V3.4.0 CONUS</Name>
+                    <Realization>NAD83(2011)</Realization>
+                    <SystemID>255</SystemID>
+                    <Type>Local</Type>
+                    <File>htdp_v3.4.0_conus_20211019.xml</File>
+                    <MinEpoch>2010.00</MinEpoch>
+                    <MaxEpoch>0</MaxEpoch>
+                    <MinimumLatitude>25</MinimumLatitude>
+                    <MaximumLatitude>49.75</MaximumLatitude>
+                    <MinimumLongitude>-125</MinimumLongitude>
+                    <MaximumLongitude>-66</MaximumLongitude>
+                </DisplacementModel>
+                <DisplacementModel>
+                    <Name>ITRF2020</Name>
+                    <Realization>ITRF2020</Realization>
+                    <SystemID>332</SystemID>
+                    <Type>Tectonic</Type>
+                    <File>plate_rotations_from_itrf2020.xml</File>
+                    <MinEpoch>0</MinEpoch>
+                    <MaxEpoch>0</MaxEpoch>
+                    <MinimumLatitude>-90</MinimumLatitude>
+                    <MaximumLatitude>90</MaximumLatitude>
+                    <MinimumLongitude>-180</MinimumLongitude>
+                    <MaximumLongitude>180</MaximumLongitude>
+                </DisplacementModel>
+            </DisplacementModels>
+            <KinematicTransformations>
+                <KinematicTransformation>
+                    <Name>ITRF2014 to NAD83(2011)</Name>
+                    <SystemID>232</SystemID>
+                    <SourceRealization>ITRF2014</SourceRealization>
+                    <TargetRealization>NAD83(2011)</TargetRealization>
+                    <ReferenceEpoch>2010.00</ReferenceEpoch>
+                    <Type>FourteenParameters</Type>
+                    <TranslationX>1.0053</TranslationX>
+                    <TranslationY>-1.90921</TranslationY>
+                    <TranslationZ>-0.54157</TranslationZ>
+                    <RotationX>-26.7815</RotationX>
+                    <RotationY>0.42078</RotationY>
+                    <RotationZ>-10.93254</RotationZ>
+                    <Scale>0.36891</Scale>
+                    <DerivativeTranslationX>0.00079</DerivativeTranslationX>
+                    <DerivativeTranslationY>-0.0006</DerivativeTranslationY>
+                    <DerivativeTranslationZ>-0.00144</DerivativeTranslationZ>
+                    <DerivativeRotationX>-0.06669</DerivativeRotationX>
+                    <DerivativeRotationY>0.75749</DerivativeRotationY>
+                    <DerivativeRotationZ>0.05129</DerivativeRotationZ>
+                    <DerivativeScale>-0.07201</DerivativeScale>
+                    <VelocityIncluded>false</VelocityIncluded>
+                </KinematicTransformation>
+                <KinematicTransformation>
+                    <Name>ITRF2020 to ITRF2014</Name>
+                    <SystemID>306</SystemID>
+                    <SourceRealization>ITRF2020</SourceRealization>
+                    <TargetRealization>ITRF2014</TargetRealization>
+                    <ReferenceEpoch>2015.00</ReferenceEpoch>
+                    <Type>FourteenParameters</Type>
+                    <TranslationX>-0.0014</TranslationX>
+                    <TranslationY>-0.0009</TranslationY>
+                    <TranslationZ>0.0014</TranslationZ>
+                    <RotationX>0</RotationX>
+                    <RotationY>0</RotationY>
+                    <RotationZ>0</RotationZ>
+                    <Scale>-0.42</Scale>
+                    <DerivativeTranslationX>0</DerivativeTranslationX>
+                    <DerivativeTranslationY>-0.0001</DerivativeTranslationY>
+                    <DerivativeTranslationZ>0.0002</DerivativeTranslationZ>
+                    <DerivativeRotationX>0</DerivativeRotationX>
+                    <DerivativeRotationY>0</DerivativeRotationY>
+                    <DerivativeRotationZ>0</DerivativeRotationZ>
+                    <DerivativeScale>0</DerivativeScale>
+                    <VelocityIncluded>false</VelocityIncluded>
+                </KinematicTransformation>
+            </KinematicTransformations>
+            <ReferenceFrameTransformations>
+                <ReferenceFrameTransformationInformation>
+                    <SourceFrameId>19</SourceFrameId>
+                    <SourceFrameEPSG>1165</SourceFrameEPSG>
+                    <SourceFrameISO>175</SourceFrameISO>
+                    <SourceFrameName>ITRF2014</SourceFrameName>
+                    <SourceFrameReferenceEpoch>2010.00</SourceFrameReferenceEpoch>
+                    <TargetFrameId>23</TargetFrameId>
+                    <TargetFrameEPSG>1116</TargetFrameEPSG>
+                    <TargetFrameISO>126</TargetFrameISO>
+                    <TargetFrameName>NAD83(2011)</TargetFrameName>
+                    <TargetFrameReferenceEpoch>2010.00</TargetFrameReferenceEpoch>
+                    <DisplacementModels>
+                        <SystemID>172</SystemID>
+                        <SystemID>255</SystemID>
+                        <SystemID>254</SystemID>
+                    </DisplacementModels>
+                    <KinematicTransformations>
+                        <SystemID>232</SystemID>
+                    </KinematicTransformations>
+                </ReferenceFrameTransformationInformation>
+                <ReferenceFrameTransformationInformation>
+                    <SourceFrameId>23</SourceFrameId>
+                    <SourceFrameEPSG>1116</SourceFrameEPSG>
+                    <SourceFrameISO>126</SourceFrameISO>
+                    <SourceFrameName>NAD83(2011)</SourceFrameName>
+                    <SourceFrameReferenceEpoch>2010.00</SourceFrameReferenceEpoch>
+                    <TargetFrameId>19</TargetFrameId>
+                    <TargetFrameEPSG>1165</TargetFrameEPSG>
+                    <TargetFrameISO>175</TargetFrameISO>
+                    <TargetFrameName>ITRF2014</TargetFrameName>
+                    <TargetFrameReferenceEpoch>2010.00</TargetFrameReferenceEpoch>
+                    <DisplacementModels>
+                        <SystemID>172</SystemID>
+                        <SystemID>255</SystemID>
+                        <SystemID>254</SystemID>
+                    </DisplacementModels>
+                    <KinematicTransformations>
+                        <SystemID>232</SystemID>
+                    </KinematicTransformations>
+                </ReferenceFrameTransformationInformation>
+                <ReferenceFrameTransformationInformation>
+                    <SourceFrameId>23</SourceFrameId>
+                    <SourceFrameEPSG>1116</SourceFrameEPSG>
+                    <SourceFrameISO>126</SourceFrameISO>
+                    <SourceFrameName>NAD83(2011)</SourceFrameName>
+                    <SourceFrameReferenceEpoch>2010.00</SourceFrameReferenceEpoch>
+                    <TargetFrameId>305</TargetFrameId>
+                    <TargetFrameEPSG>1322</TargetFrameEPSG>
+                    <TargetFrameISO>801</TargetFrameISO>
+                    <TargetFrameName>ITRF2020</TargetFrameName>
+                    <TargetFrameReferenceEpoch>2015.00</TargetFrameReferenceEpoch>
+                    <DisplacementModels>
+                        <SystemID>172</SystemID>
+                        <SystemID>332</SystemID>
+                        <SystemID>255</SystemID>
+                        <SystemID>254</SystemID>
+                    </DisplacementModels>
+                    <KinematicTransformations>
+                        <SystemID>232</SystemID>
+                        <SystemID>306</SystemID>
+                    </KinematicTransformations>
+                </ReferenceFrameTransformationInformation>
+                <ReferenceFrameTransformationInformation>
+                    <SourceFrameId>305</SourceFrameId>
+                    <SourceFrameEPSG>1322</SourceFrameEPSG>
+                    <SourceFrameISO>801</SourceFrameISO>
+                    <SourceFrameName>ITRF2020</SourceFrameName>
+                    <SourceFrameReferenceEpoch>2015.00</SourceFrameReferenceEpoch>
+                    <TargetFrameId>23</TargetFrameId>
+                    <TargetFrameEPSG>1116</TargetFrameEPSG>
+                    <TargetFrameISO>126</TargetFrameISO>
+                    <TargetFrameName>NAD83(2011)</TargetFrameName>
+                    <TargetFrameReferenceEpoch>2010.00</TargetFrameReferenceEpoch>
+                    <DisplacementModels>
+                        <SystemID>172</SystemID>
+                        <SystemID>332</SystemID>
+                        <SystemID>255</SystemID>
+                        <SystemID>254</SystemID>
+                    </DisplacementModels>
+                    <KinematicTransformations>
+                        <SystemID>306</SystemID>
+                        <SystemID>232</SystemID>
+                    </KinematicTransformations>
+                </ReferenceFrameTransformationInformation>
+            </ReferenceFrameTransformations>
+            <HorizontalAdjustment>
+                <Type>NoAdjustment</Type>
+            </HorizontalAdjustment>
+            <VerticalAdjustment>
+                <Type>NoAdjustment</Type>
+                <GeoidID/>
+                <VerticalCoordinateReferenceSystemEPSG/>
+                <VerticalDatumEPSG/>
+            </VerticalAdjustment>
+            <CombinedScaleFactor>
+                <Location>
+                    <Latitude>27.748389119435</Latitude>
+                    <Longitude>30.868566810857</Longitude>
+                    <Height>0</Height>
+                </Location>
+                <Scale>1.0001447802049</Scale>
+            </CombinedScaleFactor>
+            <TectonicPlate>
+                <Name>Unknown</Name>
+            </TectonicPlate>
+        </CoordinateSystem>
+
+        <JobProperties>
+            <Reference/>
+            <Description/>
+            <Operator/>
+            <JobNote/>
+            <TectonicPlate>Unknown</TectonicPlate>
+            <ApplyJobPointNameRange>false</ApplyJobPointNameRange>
+            <MinimumJobPointName/>
+            <MaximumJobPointName/>
+        </JobProperties>
+
+        <JobSettings>
+            <NeighbourhoodAdjustment>
+                <Applied>false</Applied>
+                <WeightExponent>0.5</WeightExponent>
+            </NeighbourhoodAdjustment>
+            <Averaging>Weighted</Averaging>
+            <UseAttributesOfBaseCode>true</UseAttributesOfBaseCode>
+        </JobSettings>
+
+        <AssociatedFiles>
+            <LinkedFiles/>
+            <ActiveMapFiles/>
+            <FeatureCodeLibrary/>
+            <ExportedFiles>
+                <File>8986.jxl</File>
+            </ExportedFiles>
+            <DefinitionFiles/>
+        </AssociatedFiles>
+
+        <TimeZone>
+            <ZoneName>Egypt Standard Time</ZoneName>
+            <HoursToUTC>-2</HoursToUTC>
+        </TimeZone>
+    </Environment>
+</JOBFile>
